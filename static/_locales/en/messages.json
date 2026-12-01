@@ -1,0 +1,16 @@
+{
+  "extName": {
+    "message": "Studywise for YouTube",
+    "description": "Product name shown in the Chrome Web Store, chrome://extensions and the toolbar tooltip. Brand word first; \"for YouTube\" is descriptive only (PRD R-08)."
+  },
+  "extShortName": {
+    "message": "Studywise"
+  },
+  "extDescription": {
+    "message": "Study & Research modes for YouTube: block Shorts and hide off-topic recommendations. Runs entirely on your device."
+  },
+  "brandName": {
+    "message": "Studywise",
+    "description": "Short product name shown in onboarding."
+  }
+}

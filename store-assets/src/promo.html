@@ -1,0 +1,56 @@
+<!doctype html>
+<!-- Chrome Web Store promo tile source. Rendered by scripts/store-assets.mjs:
+     #small → 440x280, #marquee → 1400x560. Change NAME below if the product is renamed (PRD R-08).
+     Uses only our own mark (focus ring), never the YouTube logo or play button. -->
+<html lang="en"><head><meta charset="utf-8"><style>
+  :root { --red:#cc0000; --red-strong:#a80000; --ink:#0f0f0f; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 100%; height: 100%; overflow: hidden; }
+  body { font-family: "Roboto", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; color: #fff;
+    background: radial-gradient(90% 160% at 0% 50%, #3a0d0d 0%, #1a0b0b 45%, #0f0f0f 100%);
+    display: flex; align-items: center; }
+  .wrap { display: flex; align-items: center; width: 100%; }
+  .mark { flex: none; border-radius: 22%; background: var(--red); display: grid; place-items: center; box-shadow: 0 10px 40px rgb(204 0 0 / 45%); }
+  .text { min-width: 0; }
+  /* Keep "for YouTube" visually secondary to our own brand word (PRD R-08). */
+  h1 span { color: #9a9a9a; font-weight: 500; }
+  .mark svg { width: 100%; height: 100%; }
+  h1 { font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; }
+  p { opacity: .95; line-height: 1.3; font-weight: 500; }
+  ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; }
+  li { background: rgb(204 0 0 / 22%); border: 1px solid rgb(255 78 69 / 55%); color: #ffd9d6; border-radius: 999px; font-weight: 600; }
+  /* small 440x280 */
+  .small .wrap { padding: 0 28px; gap: 20px; }
+  .small .mark { width: 92px; height: 92px; }
+  .small h1 { font-size: 30px; }
+  .small h1 span { display: block; font-size: 22px; margin-top: 2px; }
+  .small p { font-size: 15px; margin-top: 10px; color: #e6e6e6; }
+  .small ul { display: none; }
+  /* marquee 1400x560 */
+  .marquee .wrap { padding: 0 110px; gap: 60px; }
+  .marquee .mark { width: 260px; height: 260px; }
+  .marquee h1 { font-size: 84px; white-space: nowrap; }
+  .marquee p { font-size: 32px; margin-top: 18px; color: #e6e6e6; }
+  .marquee ul { gap: 14px; margin-top: 34px; }
+  .marquee li { font-size: 24px; padding: 10px 22px; }
+</style></head>
+<body>
+  <div class="wrap">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="30" fill="none" stroke="#fff" stroke-width="8.5"/><circle cx="50" cy="50" r="10" fill="#fff"/></svg>
+    </div>
+    <div class="text">
+      <h1 id="name"></h1>
+      <p>Study &amp; Research modes.<br>Shorts off, distractions hidden.</p>
+      <ul><li>Blocks Shorts</li><li>Hides off-topic videos</li><li>100% on-device</li></ul>
+    </div>
+  </div>
+  <script>
+    // Brand word first; the descriptive "for YouTube" is de-emphasised.
+    const NAME = 'Studywise', SUFFIX = ' for YouTube';
+    const h = document.getElementById('name');
+    h.append(NAME);
+    const sfx = document.createElement('span'); sfx.textContent = SUFFIX; h.append(sfx);
+    document.body.className = (location.hash.slice(1) || 'small');
+  </script>
+</body></html>

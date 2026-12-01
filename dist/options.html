@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Studywise · Settings</title>
+  <link rel="stylesheet" href="page.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1>Studywise settings</h1>
+    <section class="card" aria-labelledby="general-h"><h2 id="general-h">General</h2><div id="general-body"></div></section>
+    <section class="card" aria-labelledby="modes-h">
+      <h2 id="modes-h">Modes</h2>
+      <div id="mode-tabs" role="tablist" aria-label="Mode to edit"></div>
+      <div id="mode-panel" role="tabpanel"></div>
+    </section>
+    <section class="card" aria-labelledby="channels-h">
+      <h2 id="channels-h">Channels</h2>
+      <h3>Always show</h3>
+      <p class="help">These channels are never hidden by categories or strength. Shorts rules still apply.</p>
+      <div id="allow-body"></div>
+      <h3>Always hide (preview)</h3>
+      <div id="block-body"></div>
+    </section>
+    <section class="card" aria-labelledby="privacy-h"><h2 id="privacy-h">Privacy</h2><div id="privacy-body"></div></section>
+    <section class="card" aria-labelledby="about-h"><h2 id="about-h">About &amp; help</h2><div id="about-body"></div></section>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

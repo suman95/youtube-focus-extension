@@ -1,0 +1,27 @@
+{
+  "name": "studywise-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Studywise for YouTube: intent-based YouTube filter (Chrome MV3 extension).",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "icons": "node scripts/gen-icons.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "npm run build && node test/e2e/run-e2e.mjs",
+    "package": "npm run build && node scripts/package.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.7",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^26.6.6",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.0.1",
+    "puppeteer-core": "^25.18.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.1"
+  }
+}

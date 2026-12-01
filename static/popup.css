@@ -1,0 +1,17 @@
+body { width: 340px; padding: 12px 14px; }
+header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+header img { width: 24px; height: 24px; }
+#status { font-weight: 600; font-size: 15px; display: flex; gap: 6px; align-items: center; }
+#status::before { content: ""; width: 10px; height: 10px; border-radius: 50%; border: 2px solid currentColor; }
+#status[data-state="on"]::before { background: var(--ok); border-color: var(--ok); }
+#status[data-state="paused"]::before { background: transparent; border-style: dashed; }
+#modes { display: grid; gap: 6px; margin-bottom: 10px; }
+#session .label { font-weight: 600; margin: 6px 0 4px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips .chip { padding: 4px 10px; min-height: 28px; }
+input.custom { width: 80px; }
+.complete { font-weight: 600; }
+#actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+#actions .row { margin: 0; }
+#summary { color: var(--muted); font-size: 13px; min-height: 20px; }
+footer { border-top: 1px solid var(--border); padding-top: 8px; margin-top: 8px; display: flex; justify-content: flex-end; }

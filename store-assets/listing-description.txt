@@ -1,0 +1,68 @@
+Open YouTube to learn something, and an hour later you're watching Shorts? Studywise keeps YouTube useful for studying and research by hiding Shorts and the off-topic recommendations that pull you away.
+
+Pick a mode and you're done. Setup takes one click.
+
+━━━━━━━━━━━━━━━━━━━━
+TWO FOCUS MODES
+━━━━━━━━━━━━━━━━━━━━
+
+📘 Study mode (strictest)
+For deep work, courses and exam revision.
+• Shorts are blocked everywhere and stay locked off.
+• Keeps Education, Science & Technology, Programming, Business & Career, and Documentary & History.
+• Hides everything else from Home and the watch-page sidebar. You choose whether music stays.
+
+🔍 Research mode (flexible)
+For exploring a topic more broadly.
+• Shorts are hidden, but Shorts links you open still play.
+• Also keeps News and Health & Fitness.
+• Hides entertainment such as gaming, celebrity gossip, sports, pranks and reactions.
+
+Switch between modes anytime from the toolbar button.
+
+━━━━━━━━━━━━━━━━━━━━
+WHAT IT DOES
+━━━━━━━━━━━━━━━━━━━━
+
+✓ Blocks Shorts: the Shorts shelf, the sidebar link, Shorts in search, and /shorts pages.
+✓ Hides off-topic recommendations on the Home page and next to the video you're watching.
+✓ Never gets in your way: videos you open always play, and search works normally.
+✓ "N hidden · Review" chip: see exactly what was hidden. Show any video for this session, or always allow its channel.
+✓ Take a break: pause for 5, 15, 30 or 60 minutes. Filtering comes back on its own.
+✓ Timed focus sessions: 25, 50, 90 minutes or a custom length.
+✓ Your rules: show or hide each of 15 categories per mode, and keep "Always show" and "Always hide" channel lists.
+✓ Balanced or Strict filtering: Balanced shows videos it isn't sure about; Strict hides those too.
+✓ The toolbar badge shows the current mode at a glance.
+✓ Light and dark themes that match YouTube. Fully keyboard accessible and screen-reader friendly.
+
+━━━━━━━━━━━━━━━━━━━━
+PRIVATE BY DESIGN
+━━━━━━━━━━━━━━━━━━━━
+
+🔒 Runs 100% on your device. Videos are classified locally. No servers, no account and no tracking.
+🔒 No data collected. Studywise reads only the video titles and channel names YouTube already shows you, decides on the spot, and forgets them. Only your settings are saved, in your own browser.
+🔒 Minimal permissions: "storage" (your settings), "alarms" (to end a pause or session on time), and access to www.youtube.com only.
+🔒 No ads, no remote code and no network requests.
+
+━━━━━━━━━━━━━━━━━━━━
+GREAT FOR
+━━━━━━━━━━━━━━━━━━━━
+
+• Students preparing for exams or following online courses
+• Developers learning from tutorials without the rabbit holes
+• Researchers, writers and lifelong learners
+• Anyone who wants YouTube for learning, not endless scrolling
+
+━━━━━━━━━━━━━━━━━━━━
+HOW TO START
+━━━━━━━━━━━━━━━━━━━━
+
+1. Install Studywise. A short welcome page opens.
+2. Click "Turn on Study now", or choose a mode and customise it.
+3. Open YouTube. Shorts and distractions are gone.
+
+Tip: pin Studywise to your toolbar (puzzle icon → pin) to switch modes or take a break in one click.
+
+━━━━━━━━━━━━━━━━━━━━
+
+Studywise is an independent project. It is not affiliated with, endorsed by, or sponsored by YouTube or Google LLC. YouTube is a trademark of Google LLC.
